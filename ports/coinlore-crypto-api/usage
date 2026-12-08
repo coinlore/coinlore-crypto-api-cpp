@@ -1,0 +1,4 @@
+coinlore-crypto-api provides CMake targets:
+
+    find_package(coinlore-crypto-api CONFIG REQUIRED)
+    target_link_libraries(main PRIVATE coinlore::crypto_api)

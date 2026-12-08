@@ -1,0 +1,19 @@
+{
+  "name": "coinlore-crypto-api",
+  "version": "1.0.0",
+  "description": "Free cryptocurrency API client for C++: live prices, history, technicals and forecasts for 15,000+ coins from the CoinLore API v2. No API key needed.",
+  "homepage": "https://github.com/coinlore/coinlore-crypto-api-cpp",
+  "license": "MIT",
+  "dependencies": [
+    "curl",
+    "nlohmann-json",
+    {
+      "name": "vcpkg-cmake",
+      "host": true
+    },
+    {
+      "name": "vcpkg-cmake-config",
+      "host": true
+    }
+  ]
+}

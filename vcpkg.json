@@ -1,0 +1,11 @@
+{
+  "name": "coinlore-crypto-api",
+  "version": "1.0.0",
+  "description": "Free cryptocurrency API client for C++: CoinLore API v2",
+  "homepage": "https://github.com/coinlore/coinlore-crypto-api-cpp",
+  "license": "MIT",
+  "dependencies": [
+    "curl",
+    "nlohmann-json"
+  ]
+}
