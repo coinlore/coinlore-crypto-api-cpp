@@ -276,7 +276,7 @@ COINLORE_LIVE=1 ctest --test-dir build -R live -V       # calls the real API
 conan create . --build=missing                          # builds and tests the Conan package
 ```
 
-`ports/coinlore-crypto-api/` holds the vcpkg port, and `conanfile.py` the Conan recipe.
+`ports/coinlore-crypto-api/` holds the vcpkg port. `conanfile.py` is the Conan recipe for building from this checkout, and `conan-center/recipes/coinlore-crypto-api/` the Conan Center recipe, which downloads the tagged release.
 
 ## License
 

@@ -1,0 +1,4 @@
+sources:
+  "1.0.0":
+    url: "https://github.com/coinlore/coinlore-crypto-api-cpp/archive/v1.0.0.tar.gz"
+    sha256: "a308df84ff1ef165482c8b82c3ce58663828f06b4f2a985126a58ebcc6863903"

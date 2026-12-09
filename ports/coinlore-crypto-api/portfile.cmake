@@ -2,8 +2,7 @@ vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO coinlore/coinlore-crypto-api-cpp
     REF "v${VERSION}"
-    # Replace with the SHA512 that vcpkg prints on the first install of a new release.
-    SHA512 0
+    SHA512 566f361c02613748ba4874eb439b2252ab73f4544633dd0714d699decfebe603280d2db4653fdbbcea8dd41e7e6c1a1c6d0a8f3aae27d1d34777e36abe074b03
     HEAD_REF main
 )
 
